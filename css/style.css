@@ -288,8 +288,10 @@ button:active{
 @media(max-width:768px){
 
     .screen{
-        padding:24px 18px;
-        justify-content:flex-start;
+        padding:24px 18px 36px;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
     }
 
     h1{
@@ -317,6 +319,7 @@ button:active{
     .photos{
         grid-template-columns:1fr;
         gap:15px;
+        width:100%;
     }
 
     .photos img{
@@ -325,7 +328,7 @@ button:active{
     }
 
     #reasonBox{
-        width:min(100%, 760px);
+        width:min(100%, 92%);
         padding:25px;
         font-size:1rem;
     }
@@ -335,7 +338,10 @@ button:active{
 @media(max-width:480px){
 
     .screen{
-        padding:18px 14px;
+        padding:18px 14px 34px;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
     }
 
     h1{

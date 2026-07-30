@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Ti ❤️</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/stars.css">
+    <link rel="stylesheet" href="css/envelope.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="css/final.css">
+    <link rel="stylesheet" href="css/reasons.css">
+    <link rel="stylesheet" href="css/gift.css">
+
+
+</head>
+
+<body>
+
+    <!-- Fondo de estrellas -->
+    <div id="stars"></div>
+
+    <!-- Música -->
+    <audio id="music" loop preload="auto">
+        <source src="audio/Soy Luna - Eres (Luna y Simon) [letra].mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ========================= -->
+    <!-- Pantalla de Inicio -->
+    <!-- ========================= -->
+
+    <section id="home" class="screen active">
+
+        <h1>Hay algo que quiero mostrarte...</h1>
+
+        <p>
+            No es una página cualquiera.
+            Es un pequeño pedazo de mi corazón.
+        </p>
+
+        <button id="startButton">
+            Comenzar ❤️
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Carta -->
+    <!-- ========================= -->
+
+    <!-- Cerrar sección de regalo -->
+
+    <section id="letter" class="screen">
+
+        <div class="envelope">
+
+            <div class="front"></div>
+
+            <div class="letter">
+
+                <h2>Para Ti ❤️</h2>
+
+                <p id="typingText"></p>
+
+                <button id="nextGallery" style="display:none;">
+                    Ver nuestras fotos 📸
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Galería -->
+    <!-- ========================= -->
+
+    <section id="gallery" class="screen">
+
+        <h2>Tus besos son lo que me hacen sonreír todos los días </h2>
+
+    <div class="photos">
+
+    <img src="img/beso01.jpg.jpeg" style="--rotate:-8deg;">
+    <img src="img/beso02.jpg.jpeg" style="--rotate:6deg;">
+    <img src="img/beso03.jpg.jpeg" style="--rotate:-4deg;">
+    <img src="img/beso04.jpg.jpeg" style="--rotate:10deg;">
+    <img src="img/beso05.jpg.jpeg" style="--rotate:-6deg;">
+    <img src="img/beso06.jpg.jpeg" style="--rotate:8deg;">
+    <img src="img/beso07.jpg.jpeg" style="--rotate:-10deg;">
+    <img src="img/beso08.jpg.jpeg" style="--rotate:5deg;">
+    <img src="img/beso09.jpg.jpeg" style="--rotate:-3deg;">
+    <img src="img/beso10.jpg.jpeg" style="--rotate:9deg;">
+    <img src="img/beso11jpg.jpeg" style="--rotate:-7deg;">
+    <img src="img/beso12.jpg.jpeg" style="--rotate:4deg;">
+    <img src="img/beso13.jpg.jpeg" style="--rotate:-9deg;">
+    <img src="img/beso14.jpg.jpeg" style="--rotate:7deg;">
+    <img src="img/beso15.jpg.jpeg" style="--rotate:-5deg;">
+    <img src="img/beso16.jpg.jpeg" style="--rotate:11deg;">
+    <img src="img/beso17.jpg.jpeg" style="--rotate:-8deg;">
+    <img src="img/beso18.jpg.jpeg" style="--rotate:6deg;">
+    <img src="img/beso19.jpg.jpeg" style="--rotate:-4deg;">
+    <img src="img/beso20.jpg.jpeg" style="--rotate:10deg;">
+    <img src="img/beso21.jpg.jpeg" style="--rotate:-6deg;">
+    <img src="img/beso22.jpg.jpeg" style="--rotate:8deg;">
+    <img src="img/beso24.jpg.jpeg" style="--rotate:5deg;">
+    <img src="img/beso25.jpg.jpeg" style="--rotate:-2deg;"> 
+
+</div>
+<div id="galleryEnding">
+
+    <h2>
+        He guardado cada uno de los besitos que me has enviado. ❤️
+    </h2>
+
+    <p>
+        Y aunque ya tengo muchísimos,
+        todavía queda espacio para un millón más.
+    </p>
+
+    <button id="nextReasons">
+        Continuar ❤️
+    </button>
+
+</div>
+
+</section>
+
+    <!-- ========================= -->
+    <!-- Razones -->
+    <!-- ========================= -->
+
+    <section id="reasons" class="screen">
+
+        <h2>Razones por las que te amo</h2>
+
+        <div id="reasonBox">
+
+            <span>
+                Presiona el botón para descubrir una razón ❤️
+            </span>
+
+        </div>
+
+        <button id="reasonButton">
+            Otra razón ❤️
+        </button>
+
+        <button id="nextGift" style="display:none;">
+            Tengo una sorpresa para ti 🎁
+        </button>
+
+    </section>
+    <!-- ========================= -->
+<!-- CAJA SORPRESA -->
+<!-- ========================= -->
+
+<section id="gift" class="screen">
+
+    <h2>
+        Tengo algo más para ti... ❤️
+    </h2>
+
+
+    <div class="gift-box" id="giftBox">
+
+        <div class="gift-lid"></div>
+
+        <div class="gift-body">
+
+            🎁
+
+        </div>
+
+    </div>
+
+
+    <div id="giftMessage">
+
+        <h2>
+            Gracias por existir ❤️
+        </h2>
+
+        <p>
+
+            No existe un regalo que pueda demostrar
+            todo lo que siento por ti.
+
+            <br><br>
+
+            Pero hice esto para recordarte
+            lo importante que eres para mí.
+
+        </p>
+
+
+        <button id="goFinal">
+
+            Ver la última sorpresa ❤️
+
+        </button>
+
+    </div>
+
+    </section>
+
+    <section id="final" class="screen">
+
+        <div class="final-container">
+
+            <img 
+            src="img/final.jpg.jpeg" 
+            class="final-photo"
+            >
+
+            <div id="finalText">
+
+            </div>
+
+
+            <h1 class="love-final">
+
+                Te amo demasiado ❤️
+
+            </h1>
+
+
+        </div>
+
+    </section>
+
+    <script src="js/principal.js"></script>
+    <script src="js/stars.js"></script>
+    <script src="js/typing.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/reasons.js"></script>
+    <script src="js/gift.js"></script>
+    <script src="js/final.js"></script>
+    <!-- ====================================== -->
+<!-- VISOR DE IMAGEN -->
+<!-- ====================================== -->
+
+<div id="imageViewer">
+
+    <span id="closeViewer">&times;</span>
+
+    <img id="viewerImage" src="">
+
+    <p>
+        Uno de mis besitos favoritos ❤️
+    </p>
+
+</div>
+
+</body>
+
+</html>

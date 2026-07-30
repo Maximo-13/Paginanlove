@@ -1,0 +1,168 @@
+/* ==========================================
+                GALERÍA
+========================================== */
+
+#gallery{
+
+    background:rgba(0,0,0,.15);
+
+}
+
+.photos{
+
+    position:relative;
+
+    width:900px;
+
+    height:700px;
+
+    margin:40px auto;
+
+}
+
+/* ==========================================
+                POLAROID
+========================================== */
+
+.photos img{
+
+    position:absolute;
+
+    width:150px;
+
+    height:190px;
+
+    object-fit:cover;
+
+    background:white;
+
+    padding:10px 10px 40px;
+
+    border-radius:8px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.35);
+
+    opacity:0;
+
+    transform:translateY(-300px) scale(.8);
+
+    transition:
+
+        left 1.5s,
+
+        top 1.5s,
+
+        transform .8s,
+
+        opacity .8s;
+
+}
+/*========================================
+        FINAL DE LA GALERÍA
+========================================*/
+
+#galleryEnding{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:80%;
+
+    text-align:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:2s;
+
+    z-index:100;
+
+}
+
+@media(max-width:768px){
+
+    .photos{
+        position:static;
+        width:100%;
+        height:auto;
+        margin:20px auto;
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .photos img{
+        position:static;
+        width:100%;
+        height:190px;
+        transform:none;
+        opacity:1;
+        transition:transform .3s, opacity .3s;
+    }
+
+    #galleryEnding{
+        position:static;
+        transform:none;
+        top:auto;
+        left:auto;
+        width:100%;
+        margin-top:25px;
+        padding:0 10px;
+    }
+
+    #galleryEnding h2{
+        font-size:2rem;
+    }
+
+    #galleryEnding p{
+        font-size:1rem;
+    }
+
+}
+
+#galleryEnding.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+#galleryEnding h2{
+
+    font-size:42px;
+
+    color:white;
+
+    text-shadow:0 0 25px #ff4d88;
+
+    margin-bottom:25px;
+
+}
+
+#galleryEnding p{
+
+    font-size:22px;
+
+    color:white;
+
+    margin-bottom:35px;
+
+    line-height:1.8;
+
+}
+
+/* Oscurecer la galería */
+
+.photos.dim{
+
+    filter:brightness(.18) blur(2px);
+
+    transition:2s;
+
+}

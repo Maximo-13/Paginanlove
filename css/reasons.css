@@ -1,0 +1,118 @@
+/* =====================================
+        TARJETA DE RAZONES
+===================================== */
+
+
+#reasonBox{
+
+    width:600px;
+
+    min-height:220px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    font-size:22px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    box-shadow:0 0 30px rgba(255,77,136,.25);
+
+}
+
+
+#reasonBox.show{
+
+    animation:reasonAnimation .5s;
+
+}
+
+.reason-card{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    align-items:center;
+
+}
+
+.reason-head{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.reason-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:12px 18px;
+
+    border-radius:999px;
+
+    background:rgba(255,77,136,.16);
+
+    color:#ffbfd3;
+
+    font-weight:700;
+
+}
+
+.reason-text{
+
+    margin:0;
+
+    font-size:1.3rem;
+
+    line-height:1.9;
+
+    color:#ffffff;
+
+}
+
+@keyframes reasonAnimation{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px) scale(.9);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
+
+}

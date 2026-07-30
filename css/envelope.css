@@ -1,0 +1,144 @@
+/* ==========================================
+            CONTENEDOR DEL SOBRE
+========================================== */
+
+.envelope{
+
+    position:relative;
+
+    width:380px;
+    height:260px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    perspective:1000px;
+
+}
+
+/* ==========================================
+                CUERPO
+========================================== */
+
+.envelope::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:#ff7aa8;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+                TAPA
+========================================== */
+
+.front{
+
+    position:absolute;
+
+    width:100%;
+    height:130px;
+
+    top:0;
+
+    background:#ff5c93;
+
+    clip-path:polygon(0 0,100% 0,50% 100%);
+
+    transform-origin:top;
+
+    transition:1s;
+
+    z-index:5;
+
+}
+
+/* ==========================================
+                CARTA
+========================================== */
+
+.letter{
+
+    position:absolute;
+
+    width:90%;
+    height:90%;
+
+    background:white;
+
+    color:#333;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+    z-index:2;
+
+    overflow:auto;
+
+}
+
+.letter h2{
+
+    color:#ff4d88;
+
+    margin-bottom:15px;
+
+}
+
+.letter p{
+
+    color:#444;
+
+    text-align:left;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+          SOBRE ABIERTO
+========================================== */
+
+.envelope.open .front{
+
+    transform:rotateX(180deg);
+
+}
+
+.envelope.open .letter{
+
+    transform:translateY(-90px);
+
+}
+
+/* ==========================================
+                BOTÓN
+========================================== */
+
+.letter button{
+
+    align-self:center;
+
+}

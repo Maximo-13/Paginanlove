@@ -1,0 +1,146 @@
+/* =====================================
+            CAJA DE REGALO
+===================================== */
+
+
+.gift-box{
+
+    position:relative;
+
+    width:220px;
+
+    height:180px;
+
+    margin-top:50px;
+
+    cursor:pointer;
+
+    transition:1s;
+
+}
+
+
+/* CUERPO */
+
+.gift-body{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:220px;
+
+    height:130px;
+
+    background:#ff4d88;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:70px;
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.4);
+
+}
+
+
+/* TAPA */
+
+.gift-lid{
+
+    position:absolute;
+
+    top:0;
+
+    width:220px;
+
+    height:45px;
+
+    background:#ff7aa8;
+
+    border-radius:15px;
+
+    transition:1s;
+
+    z-index:2;
+
+}
+
+
+/* ABRIR */
+
+.gift-box.open .gift-lid{
+
+    transform:
+
+    translateY(-80px)
+
+    rotate(-15deg);
+
+}
+
+
+.gift-box.open{
+
+    transform:scale(1.1);
+
+}
+
+
+/* MENSAJE */
+
+#giftMessage{
+
+    margin-top:50px;
+
+    text-align:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:1.5s;
+
+}
+
+
+#giftMessage.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+@media(max-width:768px){
+
+    .gift-box{
+        width:180px;
+        height:140px;
+        margin-top:30px;
+    }
+
+    .gift-body{
+        width:180px;
+        height:100px;
+        font-size:54px;
+    }
+
+    .gift-lid{
+        width:180px;
+        height:40px;
+    }
+
+    #giftMessage{
+        margin-top:30px;
+        padding:0 12px;
+    }
+
+}

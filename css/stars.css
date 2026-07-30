@@ -1,0 +1,187 @@
+/* ========================= */
+/* FONDO DE ESTRELLAS */
+/* ========================= */
+
+#stars{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+/* ========================= */
+/* ESTRELLA */
+/* ========================= */
+
+.star{
+
+    position:absolute;
+
+    width:2px;
+    height:2px;
+
+    background:white;
+
+    border-radius:50%;
+
+    opacity:.8;
+
+    animation:twinkle linear infinite;
+
+    box-shadow:
+        0 0 6px white,
+        0 0 12px white;
+
+}
+
+/* ========================= */
+/* DESTELLOS */
+/* ========================= */
+
+@keyframes twinkle{
+
+    0%{
+
+        transform:translateY(0) scale(.6);
+
+        opacity:.2;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:translateY(-15px) scale(1);
+
+    }
+
+    100%{
+
+        transform:translateY(-30px) scale(.6);
+
+        opacity:.2;
+
+    }
+
+}
+
+/* ========================= */
+/* ESTRELLAS GRANDES */
+/* ========================= */
+
+.star.big{
+
+    width:4px;
+    height:4px;
+
+    background:#fff8dc;
+
+    box-shadow:
+        0 0 12px white,
+        0 0 25px white,
+        0 0 40px white;
+
+}
+
+/* ========================= */
+/* ESTRELLAS PEQUEÑAS */
+/* ========================= */
+
+.star.small{
+
+    width:1px;
+    height:1px;
+
+    opacity:.5;
+
+}
+
+/* ========================= */
+/* ESTRELLAS MEDIANAS */
+/* ========================= */
+
+.star.medium{
+
+    width:2px;
+    height:2px;
+
+}
+
+/* ========================= */
+/* EFECTO DE BRILLO */
+/* ========================= */
+
+.star::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:-2px;
+    left:-2px;
+
+    width:6px;
+    height:6px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.2);
+
+    filter:blur(4px);
+
+}
+/* ========================= */
+/* ESTRELLA FUGAZ */
+/* ========================= */
+
+.shooting-star{
+
+    position:fixed;
+
+    width:180px;
+    height:2px;
+
+    background:linear-gradient(to right,
+    white,
+    rgba(255,255,255,0));
+
+    top:0;
+    left:-200px;
+
+    transform:rotate(-25deg);
+
+    z-index:-1;
+
+    animation:shoot 2.5s linear forwards;
+
+}
+
+@keyframes shoot{
+
+    from{
+
+        transform:translateX(0) translateY(0) rotate(-25deg);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateX(1700px) translateY(600px) rotate(-25deg);
+
+        opacity:0;
+
+    }
+
+}

@@ -288,7 +288,7 @@ button:active{
 @media(max-width:768px){
 
     .screen{
-        padding:20px;
+        padding:24px 18px;
         justify-content:flex-start;
     }
 
@@ -303,13 +303,14 @@ button:active{
     p{
         font-size:1rem;
         max-width:100%;
+        margin:0 auto;
     }
 
     button{
         padding:12px 28px;
         font-size:16px;
         width:100%;
-        max-width:320px;
+        max-width:360px;
         margin:20px auto 0;
     }
 
@@ -324,7 +325,7 @@ button:active{
     }
 
     #reasonBox{
-        width:90%;
+        width:min(100%, 760px);
         padding:25px;
         font-size:1rem;
     }
@@ -334,7 +335,7 @@ button:active{
 @media(max-width:480px){
 
     .screen{
-        padding:16px;
+        padding:18px 14px;
     }
 
     h1{

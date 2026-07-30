@@ -142,3 +142,44 @@
     align-self:center;
 
 }
+
+@media(max-width:768px){
+
+    .envelope{
+        width:min(100%,320px);
+        height:auto;
+        padding:0 10px;
+    }
+
+    .front{
+        height:110px;
+    }
+
+    .letter{
+        width:95%;
+        height:auto;
+        padding:18px;
+        transform:translateY(30px);
+    }
+
+    .letter p{
+        font-size:0.95rem;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .envelope{
+        width:100%;
+    }
+
+    .front{
+        height:100px;
+    }
+
+    .letter{
+        padding:16px;
+    }
+
+}

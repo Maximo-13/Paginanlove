@@ -12,11 +12,17 @@
 
     position:relative;
 
-    width:900px;
+    width:min(100%,900px);
+
+    max-width:100%;
 
     height:700px;
 
+    min-height:520px;
+
     margin:40px auto;
+
+    overflow:hidden;
 
 }
 
@@ -81,6 +87,19 @@
     transition:2s;
 
     z-index:100;
+
+}
+
+@media(max-width:992px){
+
+    .photos{
+        height:620px;
+    }
+
+    .photos img{
+        width:140px;
+        height:180px;
+    }
 
 }
 

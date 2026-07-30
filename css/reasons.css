@@ -116,3 +116,37 @@
 
 
 }
+
+@media(max-width:768px){
+
+    #reasonBox{
+        width:min(100%, 92%);
+        min-height:200px;
+        padding:28px 18px;
+        font-size:1rem;
+    }
+
+    .reason-text{
+        font-size:1.1rem;
+        line-height:1.75;
+    }
+
+}
+
+@media(max-width:480px){
+
+    #reasonBox{
+        padding:20px 14px;
+        min-height:180px;
+    }
+
+    .reason-badge{
+        padding:10px 14px;
+    }
+
+    .reason-text{
+        font-size:1rem;
+        line-height:1.7;
+    }
+
+}

@@ -144,3 +144,28 @@
     }
 
 }
+
+@media(max-width:480px){
+
+    .gift-box{
+        width:150px;
+        height:120px;
+    }
+
+    .gift-body{
+        width:150px;
+        height:90px;
+        font-size:44px;
+    }
+
+    .gift-lid{
+        width:150px;
+        height:36px;
+    }
+
+    #giftMessage{
+        margin-top:24px;
+        padding:0 10px;
+    }
+
+}

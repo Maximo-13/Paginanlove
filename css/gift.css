@@ -7,11 +7,11 @@
 
     position:relative;
 
-    width:220px;
+    width:min(220px, 70vw);
 
     height:180px;
 
-    margin-top:50px;
+    margin-top:30px;
 
     cursor:pointer;
 
@@ -28,7 +28,7 @@
 
     bottom:0;
 
-    width:220px;
+    width:100%;
 
     height:130px;
 
@@ -59,7 +59,7 @@
 
     top:0;
 
-    width:220px;
+    width:100%;
 
     height:45px;
 
@@ -148,18 +148,16 @@
 @media(max-width:480px){
 
     .gift-box{
-        width:150px;
+        width:min(150px, 78vw);
         height:120px;
     }
 
     .gift-body{
-        width:150px;
         height:90px;
         font-size:44px;
     }
 
     .gift-lid{
-        width:150px;
         height:36px;
     }
 

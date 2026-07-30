@@ -5,7 +5,9 @@
 
 #reasonBox{
 
-    width:600px;
+    width:min(100%, 680px);
+
+    max-width:100%;
 
     min-height:220px;
 
@@ -15,7 +17,7 @@
 
     border-radius:25px;
 
-    padding:40px;
+    padding:clamp(20px, 4vw, 40px);
 
     display:flex;
 
@@ -86,7 +88,7 @@
 
     margin:0;
 
-    font-size:1.3rem;
+    font-size:clamp(1rem, 2.2vw, 1.3rem);
 
     line-height:1.9;
 
@@ -122,12 +124,12 @@
     #reasonBox{
         width:min(100%, 92%);
         min-height:200px;
-        padding:28px 18px;
+        padding:24px 18px;
         font-size:1rem;
     }
 
     .reason-text{
-        font-size:1.1rem;
+        font-size:1.05rem;
         line-height:1.75;
     }
 

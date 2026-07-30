@@ -96,7 +96,7 @@
 
     transition:1s;
 
-    z-index:2;
+    z-index:10;
 
     overflow:auto;
 
@@ -132,7 +132,7 @@
 
 .envelope.open .letter{
 
-    transform:translateY(-70px);
+    transform:translateY(-90px) scale(1.02);
 
 }
 
@@ -185,6 +185,10 @@
     .letter{
         padding:14px;
         transform:translateY(24px);
+    }
+
+    .envelope.open .letter{
+        transform:translateY(-70px) scale(1.01);
     }
 
 }
